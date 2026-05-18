@@ -1,0 +1,376 @@
+/* style.css */
+:root{
+    --primary:#00ff88;
+    --dark:#0a0a0a;
+    --light:#f4f4f4;
+    --green:#27ae60;
+    --blue:#2980b9;
+    --purple:#8e44ad;
+    --orange:#e67e22;
+    --red:#e74c3c;
+    --card-bg:#161616;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+body{
+    background:var(--light);
+    overflow-x:hidden;
+}
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1.5rem 5%;
+    background:rgba(15,15,15,0.95);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:white;
+    font-weight:900;
+    font-size:1.5rem;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+    object-fit:contain;
+    border-radius:50%;
+}
+
+.logo span{
+    color:var(--primary);
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li a{
+    color:white;
+    text-decoration:none;
+    margin-left:2rem;
+    font-weight:700;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover{
+    color: var(--primary);
+}
+
+.hero{
+    height:90vh;
+    background: linear-gradient(135deg, rgba(0,0,0,0.9) 20%, rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1547915771-002f232491a9?auto=format&fit=crop&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.slide-content h1{
+    font-size:4rem;
+}
+
+.badge{
+    background:var(--primary);
+    color:black;
+    padding:5px 15px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+.hero-btns{
+    margin-top:20px;
+}
+
+.btn-primary, .btn-secondary{
+    padding:12px 24px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:700;
+    margin:10px;
+    display:inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-primary{
+    background:var(--primary);
+    color:black;
+}
+
+.btn-primary:hover{
+    box-shadow: 0 0 15px var(--primary);
+    transform: translateY(-2px);
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
+
+.btn-secondary:hover{
+    background: white;
+    color: black;
+    transform: translateY(-2px);
+}
+
+.section{
+    padding:100px 5%;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.history-layout{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.highlight{
+    color:var(--primary);
+}
+
+.history-description{
+    border-left:3px solid var(--primary);
+    padding-left:20px;
+    flex: 1;
+    min-width: 300px;
+}
+
+.team, .sponsors-section, .design-section, .presentation-video, .image-identity{
+    background:black;
+    color:white;
+}
+
+.section-header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.underline{
+    width:100px;
+    height:4px;
+    background:var(--primary);
+    margin:10px auto;
+}
+
+/* Estilos de la sección Video */
+.video-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 3px solid var(--primary);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+}
+
+.video-wrapper video {
+    width: 100%;
+    display: block;
+}
+
+/* Cuadrículas e Imágenes de Diseños */
+.team-grid, .design-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.design-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #222;
+}
+
+.design-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.design-info {
+    padding: 20px;
+}
+
+.design-info h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* Estilos de Identidad de Imagen */
+.identity-layout {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.identity-img {
+    flex: 1;
+    min-width: 300px;
+}
+
+.identity-img img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.identity-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.identity-text h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* Estilos Miembros Equipo */
+.member-card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.member-card .icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.card-green .icon { color: var(--primary); }
+.card-blue .icon { color: var(--blue); }
+.card-purple .icon { color: var(--purple); }
+.card-orange .icon { color: var(--orange); }
+.card-red .icon { color: var(--red); }
+
+/* Estilos de Patrocinadores (Logos) */
+.sponsors-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.sponsor-logo {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.sponsor-img {
+    max-width: 260px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-sponsor {
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.sponsor-img-footer {
+    max-width: 140px;
+    height: auto;
+    background: white;
+    padding: 6px;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+/* Menu Celular */
+.menu-toggle {
+    display: none;
+}
+
+.menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 999;
+    transition: 0.3s;
+}
+
+.menu-overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* Footer */
+footer {
+    background: #0f0f0f;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.socials a {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.socials a:hover {
+    color: var(--primary);
+}
+
+.copy {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .nav-links {
+        position: fixed;
+        right: -100%;
+        top: 0;
+        height: 100vh;
+        width: 75%;
+        background: #0f0f0f;
+        flex-direction: column;
+        justify-content: center;
+        padding: 40px;
+        transition: 0.5s ease;
+        z-index: 1000;
+    }
+    .nav-links.active { right: 0; }
+    .menu-toggle { display: block; cursor: pointer; z-index: 1001; }
+    .menu-toggle span { display: block; width: 25px; height: 3px; background: white; margin: 5px; }
+    .slide-content h1 { font-size: 2.5rem; }
+}
